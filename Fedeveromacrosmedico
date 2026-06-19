@@ -1,0 +1,41 @@
+<button class="btn" onclick="copy(this,'/do ¡TASER! ¡TASER! ¡TASER! Retroceda inmediatamente y abandone la zona de peligro.')">/do ¡TASER! ¡TASER! ¡TASER! Retroceda inmediatamente y abandone la zona de peligro.</button>
+
+<button class="btn" onclick="copy(this,'/do ¡TASER! ¡TASER! ¡TASER! Procedimiento realizado en entorno de entrenamiento supervisado.')">/do ¡TASER! ¡TASER! ¡TASER! Procedimiento realizado en entorno de entrenamiento supervisado.</button>
+
+<button class="btn" onclick="copy(this,'/do Iniciando evaluación y control de signos vitales del paciente.')">/do Iniciando evaluación y control de signos vitales del paciente.</button>
+
+<button class="btn" onclick="copy(this,'/do Aplicando botiquín de primeros auxilios y procedimientos de estabilización al paciente.')">/do Aplicando botiquín de primeros auxilios y procedimientos de estabilización al paciente.</button>
+
+<button class="btn" onclick="copy(this,'/do Administrando la medicación correspondiente según la evaluación médica realizada.')">/do Administrando la medicación correspondiente según la evaluación médica realizada.</button>
+
+<button class="btn" onclick="copy(this,'/flobby Solicito autorización para realizar práctica de RCP bajo supervisión de un instructor.')">/flobby Solicito autorización para realizar práctica de RCP bajo supervisión de un instructor.</button>
+
+<button class="btn" onclick="copy(this,'/do Cámara corporal activada y registrando procedimiento.')">/do Cámara corporal activada y registrando procedimiento.</button>
+
+<button class="btn" onclick="copy(this,'/flobby En desplazamiento hacia la ubicación asignada para entrega de medicamentos.')">/flobby En desplazamiento hacia la ubicación asignada para entrega de medicamentos.</button>
+
+<button class="btn" onclick="copy(this,'/flobby En ruta hacia una llamada de emergencia. Tiempo estimado de llegada en curso.')">/flobby En ruta hacia una llamada de emergencia. Tiempo estimado de llegada en curso.</button>
+
+<button class="btn" onclick="copy(this,'/me Los Servicios Médicos no intervendrán en zonas activas de combate o situaciones que representen riesgo para el personal sanitario.')">/me Los Servicios Médicos no intervendrán en zonas activas de combate o situaciones que representen riesgo para el personal sanitario.</button>
+
+<button class="btn" onclick="copy(this,'/do Por favor, mantengan las armas enfundadas mientras permanezcan dentro de las instalaciones del hospital.')">/do Por favor, mantengan las armas enfundadas mientras permanezcan dentro de las instalaciones del hospital.</button>
+
+<button class="btn" onclick="copy(this,'/do Si ya recibió atención médica, le solicitamos retirarse del hospital para liberar espacio a otros pacientes.')">/do Si ya recibió atención médica, le solicitamos retirarse del hospital para liberar espacio a otros pacientes.</button>
+
+<button class="btn" onclick="copy(this,'/flobby (CÓDIGO VERDE) Todas las emergencias han sido atendidas satisfactoriamente.')">/flobby (CÓDIGO VERDE) Todas las emergencias han sido atendidas satisfactoriamente.</button>
+
+<button class="btn" onclick="copy(this,'/flobby (CÓDIGO ROJO) Situación crítica en el hospital. Se requiere apoyo inmediato.')">/flobby (CÓDIGO ROJO) Situación crítica en el hospital. Se requiere apoyo inmediato.</button>
+
+<button class="btn" onclick="copy(this,'/flobby (CÓDIGO AZUL) Se solicita presencia policial en el hospital por alteración del orden.')">/flobby (CÓDIGO AZUL) Se solicita presencia policial en el hospital por alteración del orden.</button>
+
+<button class="btn" onclick="copy(this,'/me Buenas tardes, mi nombre es (NOMBRE), rango (RANGO MÉDICO), perteneciente a los Servicios Médicos de Madera.')">/me Buenas tardes, mi nombre es (NOMBRE), rango (RANGO MÉDICO), perteneciente a los Servicios Médicos de Madera.</button>
+
+<button class="btn" onclick="copy(this,'/flobby Capacitación en curso para nuevo enfermero: macros, procedimientos médicos y protocolos de servicio.')">/flobby Capacitación en curso para nuevo enfermero: macros, procedimientos médicos y protocolos de servicio.</button>
+
+<button class="btn" onclick="copy(this,'/flobby (10-8) Personal médico disponible y en servicio activo.')">/flobby (10-8) Personal médico disponible y en servicio activo.</button>
+
+<button class="btn" onclick="copy(this,'/flobby (10-7) Personal médico fuera de servicio.')">/flobby (10-7) Personal médico fuera de servicio.</button>
+
+<button class="btn" onclick="copy(this,'/flobby (10-4) Mensaje recibido y comprendido.')">/flobby (10-4) Mensaje recibido y comprendido.</button>
+
+<button class="btn" onclick="copy(this,'/flobby Anular el comunicado anterior. Favor ignorar la información emitida.')">/flobby Anular el comunicado anterior. Favor ignorar la información emitida.</button>

@@ -1,2 +1,0 @@
-# Verofedemedicomacro
-Medico
